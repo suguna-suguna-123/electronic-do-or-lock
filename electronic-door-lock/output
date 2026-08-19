@@ -1,0 +1,7 @@
+Time=0  | Enter=0 | Password=0000 | Unlock=0 | Wrong=0
+Time=20 | Enter=1 | Password=0101 | Unlock=0 | Wrong=1
+Time=30 | Enter=0 | Password=0101 | Unlock=0 | Wrong=0
+Time=40 | Enter=1 | Password=1011 | Unlock=1 | Wrong=0
+Time=50 | Enter=0 | Password=1011 | Unlock=0 | Wrong=0
+Time=60 | Enter=1 | Password=1111 | Unlock=0 | Wrong=1
+Time=70 | Enter=0 | Password=1111 | Unlock=0 | Wrong=0
